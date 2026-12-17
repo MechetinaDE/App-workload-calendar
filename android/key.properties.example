@@ -1,0 +1,4 @@
+storeFile=app/keys/ritm-upload-key.jks
+storePassword=REPLACE_WITH_YOUR_STORE_PASSWORD
+keyAlias=ritm-upload
+keyPassword=REPLACE_WITH_YOUR_KEY_PASSWORD
